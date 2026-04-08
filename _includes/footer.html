@@ -1,0 +1,29 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-text">NAONE CORP</span>
+        <p class="footer-tagline">Disaster Relief &amp; Non-Profit Ventures</p>
+      </div>
+
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="{{ '/mission/' | relative_url }}">Mission</a></li>
+          <li><a href="{{ '/meet-the-team/' | relative_url }}">Team</a></li>
+          <li><a href="{{ '/photos/' | relative_url }}">Photos</a></li>
+          <li><a href="{{ '/newsletters/' | relative_url }}">Newsletters</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          <li><a href="{{ '/donate/' | relative_url }}" class="footer-donate">Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-notice">
+      <p><strong>Important Notice:</strong> NAONE is currently an incorporated organization and in the process of applying for 501(c)(3) nonprofit status with the IRS. While we are actively engaged in charitable work and disaster relief efforts, donations made at this time are not tax-deductible. We are committed to transparency and will update our supporters as soon as our status is confirmed.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {{ 'now' | date: "%Y" }} NAONE Corp. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,32 @@
+---
+layout: page
+title: Photos
+page_title: Photos
+page_subtitle: Documenting our disaster relief efforts, construction projects, volunteer activities, and community support.
+permalink: /photos/
+---
+
+<section class="photo-gallery">
+  <div class="container">
+    <div class="gallery-grid">
+      <!--
+        To add photos:
+        1. Place image files in /assets/images/gallery/
+        2. Replace the placeholder divs below with <img> tags
+        3. Add or remove gallery-item divs as needed
+
+        Example:
+        <div class="gallery-item">
+          <img src="/assets/images/gallery/photo-name.jpg" alt="Description of the photo">
+        </div>
+      -->
+      {% for i in (1..12) %}
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          Photo {{ i }} &mdash; Add image to /assets/images/gallery/
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

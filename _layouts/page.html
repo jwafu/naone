@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="page-content">
+  {% if page.page_title %}
+  <div class="page-header">
+    <div class="container">
+      <h1>{{ page.page_title }}</h1>
+      {% if page.page_subtitle %}
+      <p class="page-subtitle">{{ page.page_subtitle }}</p>
+      {% endif %}
+    </div>
+  </div>
+  {% endif %}
+
+  {{ content }}
+</article>

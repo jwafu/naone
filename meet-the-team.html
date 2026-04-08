@@ -1,0 +1,48 @@
+---
+layout: page
+title: Meet the Team
+page_title: Meet the Team
+permalink: /meet-the-team/
+---
+
+<!-- Team Introduction -->
+<section class="team-intro">
+  <div class="container">
+    <p class="team-quote">"It's not about us, it's about the communities we serve."</p>
+
+    <p>In keeping with our core philosophy, we have decided to leave our personal faces off of our website. NAONE was not built for recognition &mdash; it was built for impact.</p>
+
+    <p>We are the hands and feet of those who cannot serve. Our leadership team built Camp Miller in Pensacola, North Carolina, and expanded our non-profit work following Hurricane Helene relief efforts.</p>
+
+    <p>We challenge traditional nonprofit models by focusing entirely on community needs rather than organizational visibility. Our approach centers on managing volunteer relationships, building community connections, and delivering results that matter.</p>
+
+    <p>If you would like to learn more about who we are or what drives us, we welcome conversations and video calls. Reach out and connect with us directly.</p>
+
+    <a href="{{ '/contact/' | relative_url }}" class="team-cta">Get In Contact</a>
+  </div>
+</section>
+
+<!-- Photo Gallery Preview -->
+<section class="photo-gallery section--alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Work in Action</h2>
+      <p>Photos documenting our disaster relief efforts, construction projects, and community support.</p>
+    </div>
+
+    <div class="gallery-grid">
+      {% for i in (1..6) %}
+      <div class="gallery-item">
+        <div class="gallery-placeholder">
+          <!-- Replace with: <img src="/assets/images/gallery/photo-{{ i }}.jpg" alt="NAONE team at work"> -->
+          Photo {{ i }} &mdash; Add image
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="{{ '/photos/' | relative_url }}" class="hero-cta">View All Photos</a>
+    </div>
+  </div>
+</section>
