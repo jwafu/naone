@@ -1,0 +1,29 @@
+---
+layout: page
+title: Newsletters
+page_title: Newsletters
+page_subtitle: Find our monthly reports, updates, and other short writings around the current operations and status of NAONE Corp.
+permalink: /newsletters/
+---
+
+<section class="newsletters-list">
+  <div class="container">
+    {% assign sorted_newsletters = site.newsletters | sort: 'date' | reverse %}
+    {% for post in sorted_newsletters %}
+    <a href="{{ post.url | relative_url }}" class="newsletter-item">
+      <p class="newsletter-date">{{ post.date | date: "%B %d, %Y" }}</p>
+      <h3>{{ post.title }}</h3>
+      {% if post.excerpt_text %}
+      <p class="newsletter-excerpt">{{ post.excerpt_text }}</p>
+      {% endif %}
+      <span class="newsletter-read-more">Read More &rarr;</span>
+    </a>
+    {% endfor %}
+
+    {% if site.newsletters.size == 0 %}
+    <div class="text-center text-muted mt-4">
+      <p>No newsletters yet. Add newsletter posts to the <code>_newsletters</code> folder.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,114 @@
+---
+layout: page
+title: Contact
+permalink: /contact/
+---
+
+<section class="contact-section">
+  <div class="contact-layout">
+    <!-- Left Column: Info -->
+    <div class="contact-info">
+      <h2>Get in touch</h2>
+      <p>Fill out this form to get in touch with us regardless of your inquiry, and we will be sure to get back soon. Even if you are just leaving a note, we will get back to you via email or phone as soon as we can. Thank you again for taking the time to fill it out!</p>
+    </div>
+
+    <!-- Right Column: Form -->
+    <div class="contact-form-wrapper">
+      <!--
+        ==========================================
+        GOOGLE FORM INTEGRATION
+        ==========================================
+
+        Option 1: EMBEDDED GOOGLE FORM (Recommended)
+        Uncomment the iframe below and replace the src URL
+        with your Google Form's embed URL.
+
+        To get the embed URL:
+        1. Open your Google Form
+        2. Click "Send" button
+        3. Click the embed icon (<>)
+        4. Copy the URL from the iframe src attribute
+
+        <iframe
+          src="YOUR_GOOGLE_FORM_EMBED_URL_HERE"
+          class="google-form-embed"
+          title="Contact Form"
+          frameborder="0"
+          marginheight="0"
+          marginwidth="0">
+          Loading…
+        </iframe>
+
+        ==========================================
+
+        Option 2: CUSTOM FORM SUBMITTING TO GOOGLE FORMS
+        The form below can submit directly to a Google Form.
+        Update the data-google-form attribute and input name
+        attributes to match your Google Form's field entry IDs.
+
+        To find entry IDs:
+        1. Open your Google Form's pre-filled link
+        2. Each field will have an entry.XXXXXXX parameter
+        3. Use those as the name attributes below
+
+        ==========================================
+      -->
+
+      <form id="contact-form" data-google-form="">
+        <!-- Update name attributes to match your Google Form entry IDs -->
+        <!-- Example: name="entry.123456789" -->
+
+        <div class="form-group">
+          <label for="contact-name">Name *</label>
+          <input type="text" id="contact-name" name="entry.name" placeholder="First and last name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Email *</label>
+          <input type="email" id="contact-email" name="entry.email" placeholder="your@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-phone">Phone</label>
+          <input type="tel" id="contact-phone" name="entry.phone" placeholder="(optional)">
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message">Message *</label>
+          <textarea id="contact-message" name="entry.message" placeholder="How can we help?" required></textarea>
+        </div>
+
+        <fieldset class="checkbox-group">
+          <legend>Reason for Filling Out Form</legend>
+          <label class="checkbox-option">
+            <input type="checkbox" name="entry.reason" value="Donations">
+            <span>Donations</span>
+          </label>
+          <label class="checkbox-option">
+            <input type="checkbox" name="entry.reason" value="Document Request">
+            <span>Document Request</span>
+          </label>
+          <label class="checkbox-option">
+            <input type="checkbox" name="entry.reason" value="Volunteering">
+            <span>Volunteering</span>
+          </label>
+          <label class="checkbox-option">
+            <input type="checkbox" name="entry.reason" value="Join Our Callsheet">
+            <span>Join Our Callsheet</span>
+          </label>
+          <label class="checkbox-option">
+            <input type="checkbox" name="entry.reason" value="Testimonial">
+            <span>Testimonial</span>
+          </label>
+        </fieldset>
+
+        <button type="submit" class="form-submit">Submit</button>
+      </form>
+
+      <div id="form-success" class="form-success">
+        <h3>Thank you!</h3>
+        <p>We've received your message and will get back to you as soon as possible.</p>
+      </div>
+    </div>
+  </div>
+</section>

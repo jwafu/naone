@@ -1,0 +1,35 @@
+title: NAONE CORP
+description: Disaster Relief & Non-Profit Ventures
+url: ""
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+
+# Collections for newsletters
+collections:
+  newsletters:
+    output: true
+    permalink: /newsletters/:title/
+    sort_by: date
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: newsletters
+    values:
+      layout: newsletter
+
+# Exclude from build
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
